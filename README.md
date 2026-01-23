@@ -2,6 +2,10 @@
 
 Windows batch scripts to automate eRupee transactions using ADB (Android Debug Bridge) over WiFi.
 
+## Purpose
+
+This tool was built for Federal Bank employees to perform bulk transactions for server load testing and stress testing purposes. It enables automated execution of multiple eRupee transactions to evaluate server performance under high-volume conditions.
+
 ## Prerequisites
 
 - Windows OS
